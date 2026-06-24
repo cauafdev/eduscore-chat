@@ -1,0 +1,24 @@
+{
+  "alunos": {
+    "julia silva": {"matematica": 7, "ciencias_natureza": 5, "ciencias_humanas": 3, "linguagens": 9, "redacao": 4},
+    "maria souza": {"matematica": 4, "ciencias_natureza": 10, "ciencias_humanas": 6, "linguagens": 1, "redacao": 8},
+    "ana oliveira": {"matematica": 11, "ciencias_natureza": 4, "ciencias_humanas": 9, "linguagens": 10, "redacao": 0},
+    "beatriz santos": {"matematica": 8, "ciencias_natureza": 9, "ciencias_humanas": 1, "linguagens": 8, "redacao": 3},
+    "carla lima": {"matematica": 5, "ciencias_natureza": 3, "ciencias_humanas": 4, "linguagens": 7, "redacao": 7},
+    "fernanda costa": {"matematica": 1, "ciencias_natureza": 8, "ciencias_humanas": 7, "linguagens": 2, "redacao": 10},
+    "larissa almeida": {"matematica": 9, "ciencias_natureza": 2, "ciencias_humanas": 10, "linguagens": 6, "redacao": 6},
+    "camila pereira": {"matematica": 6, "ciencias_natureza": 7, "ciencias_humanas": 5, "linguagens": 5, "redacao": 9},
+    "isabela ferreira": {"matematica": 3, "ciencias_natureza": 6, "ciencias_humanas": 8, "linguagens": 4, "redacao": 2},
+    "laura rocha": {"matematica": 10, "ciencias_natureza": 1, "ciencias_humanas": 2, "linguagens": 3, "redacao": 5},
+    "sophia alves": {"matematica": 2, "ciencias_natureza": 5, "ciencias_humanas": 6, "linguagens": 9, "redacao": 7},
+    "gabriela barros": {"matematica": 7, "ciencias_natureza": 9, "ciencias_humanas": 4, "linguagens": 2, "redacao": 1},
+    "leticia nascimento": {"matematica": 5, "ciencias_natureza": 6, "ciencias_humanas": 3, "linguagens": 8, "redacao": 10},
+    "bruna araujo": {"matematica": 8, "ciencias_natureza": 2, "ciencias_humanas": 1, "linguagens": 7, "redacao": 6},
+    "rafael moreira": {"matematica": 9, "ciencias_natureza": 10, "ciencias_humanas": 5, "linguagens": 4, "redacao": 3},
+    "joao ribeiro": {"matematica": 6, "ciencias_natureza": 3, "ciencias_humanas": 7, "linguagens": 1, "redacao": 8},
+    "lucas cardoso": {"matematica": 4, "ciencias_natureza": 7, "ciencias_humanas": 9, "linguagens": 6, "redacao": 5},
+    "pedro teixeira": {"matematica": 10, "ciencias_natureza": 4, "ciencias_humanas": 2, "linguagens": 3, "redacao": 9},
+    "mateus mendes": {"matematica": 1, "ciencias_natureza": 8, "ciencias_humanas": 6, "linguagens": 5, "redacao": 7},
+    "felipe silva": {"matematica": 7, "ciencias_natureza": 5, "ciencias_humanas": 8, "linguagens": 10, "redacao": 4}
+  }
+}
