@@ -1,81 +1,81 @@
 # EduScore Chat
 
-Chatbot educacional de linha de comando para analise de desempenho escolar. O sistema interpreta perguntas em linguagem natural sobre notas de alunos e responde com dados, estatisticas e comparacoes.
+Command-line educational chatbot for student performance analysis. The system interprets natural language questions about student grades and responds with data, statistics and comparisons.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 
-## Sobre o projeto
+## About the project
 
-O EduScore Chat nasceu como um motor de recomendacao educacional e evoluiu para um sistema completo de analise de dados escolares. O foco esta em **arquitetura limpa** e **separacao de responsabilidades**, preparado para escalar com machine learning no futuro.
+EduScore Chat started as an educational recommendation engine and evolved into a complete student data analysis system. The focus is on **clean architecture** and **separation of concerns**, prepared to scale with machine learning in the future.
 
-### Arquitetura
+### Architecture
 
-O sistema segue uma arquitetura em 4 camadas independentes:
+The system follows a 4-layer independent architecture:
 
 ```
-Texto do usuario
-      |
-  [Parser]         -> converte texto em query estruturada (dict)
-      |
-  [Analytics]      -> calcula sobre dados puros (sem tocar texto)
-      |
-  [Responses]      -> formata resultado para exibicao (sem calcular)
-      |
-  [Chatbot]        -> orquestra o fluxo entre as camadas
+User text
+    |
+[Parser]         -> converts text into structured query (dict)
+    |
+[Analytics]      -> calculates on raw data (no text handling)
+    |
+[Responses]      -> formats result for display (no calculations)
+    |
+[Chatbot]        -> orchestrates the flow between layers
 ```
 
-| Camada | Arquivo | Responsabilidade |
+| Layer | File | Responsibility |
 |---|---|---|
-| Data Layer | `data_layer.py` | Acesso ao JSON, busca de alunos e notas |
-| Analytics Engine | `analytics.py` | Calculos puros: media, ranking, filtros, estatisticas |
-| Intent Parser | `parser.py` | Linguagem natural -> dicts estruturados |
-| Response Formatter | `responses.py` | Dados -> texto formatado para o usuario |
-| Orchestrator | `chatbot.py` | Conecta parser, analytics e responses |
+| Data Layer | `data_layer.py` | JSON access, student and grade lookup |
+| Analytics Engine | `analytics.py` | Pure calculations: average, ranking, filters, statistics |
+| Intent Parser | `parser.py` | Natural language -> structured dicts |
+| Response Formatter | `responses.py` | Data -> formatted text for the user |
+| Orchestrator | `chatbot.py` | Connects parser, analytics and responses |
 
-### Funcionalidades
+### Features
 
-**Consultas individuais**
-- Nota de um aluno em uma materia
-- Boletim completo com status de aprovacao
-- Media geral do aluno
-- Ponto forte e ponto fraco
-- Situacao detalhada (aprovado/reprovado por materia)
+**Individual queries**
+- Student grade in a subject
+- Full report card with approval status
+- Student overall average
+- Strengths and weaknesses
+- Detailed status (approved/failed by subject)
 
-**Analise da turma**
-- Media da turma (geral ou por materia)
-- Mediana
-- Nota maxima e minima (com identificacao dos alunos)
-- Ranking geral ou por materia
-- Top N alunos
-- Alunos acima/abaixo de um valor
-- Aprovados e reprovados com percentual
-- Melhor e pior aluno
-- Materia mais facil e mais dificil
-- Aluno mais regular e mais irregular (desvio padrao)
-- Quem tirou 10 / quem zerou
-- Estatisticas completas por materia
-- Medias por materia com grafico de barras
-- Resumo geral da turma (dashboard)
+**Class analysis**
+- Class average (overall or by subject)
+- Median
+- Maximum and minimum grade (with student identification)
+- Overall or per-subject ranking
+- Top N students
+- Students above/below a value
+- Approved and failed with percentage
+- Best and worst student
+- Easiest and hardest subject
+- Most regular and most irregular student (standard deviation)
+- Who scored 10 / who scored zero
+- Complete statistics by subject
+- Averages by subject with bar chart
+- General class summary (dashboard)
 
-**Comparacao entre alunos**
-- Tabela lado a lado com todas as materias
-- Placar de vitorias e empates
-- Comparacao de medias
+**Student comparison**
+- Side-by-side table with all subjects
+- Win and tie scoreboard
+- Average comparison
 
-**Conversa natural**
-- Saudacoes, despedidas, agradecimentos
-- Respostas a elogios, espanto, risadas
-- Menu de ajuda com exemplos
-- Suporte a Ollama (LLM local) como fallback de NLP
+**Natural conversation**
+- Greetings, farewells, thank-yous
+- Responses to compliments, surprise, laughter
+- Help menu with examples
+- Ollama support (local LLM) as NLP fallback
 
-## Como usar
+## How to use
 
 ```bash
 python main.py
 ```
 
-Exemplos de perguntas:
+Example questions:
 
 ```
 Qual a nota da Julia Silva em matematica?
@@ -90,36 +90,36 @@ Top 5 em redacao
 Qual a situacao da Beatriz Santos?
 ```
 
-## Estrutura do projeto
+## Project structure
 
 ```
 eduscore-chat/
-  config.py          # configuracoes e constantes
-  data_layer.py      # acesso aos dados (JSON)
-  analytics.py       # motor de calculos
-  parser.py          # interpretacao de linguagem natural
-  responses.py       # formatacao de respostas
-  chatbot.py         # orquestrador
-  main.py            # ponto de entrada
+  config.py          # settings and constants
+  data_layer.py      # data access (JSON)
+  analytics.py       # calculation engine
+  parser.py          # natural language interpretation
+  responses.py       # response formatting
+  chatbot.py         # orchestrator
+  main.py            # entry point
   data/
-    alunos.json      # base de dados dos alunos
+    alunos.json      # student database
 ```
 
-## Tecnologias
+## Technologies
 
-- **Python 3** — sem dependencias externas para o core
-- **JSON** — persistencia de dados
-- **Regex** — parser de linguagem natural
-- **Ollama** (opcional) — LLM local como fallback de NLP
+- **Python 3** — no external dependencies for the core
+- **JSON** — data persistence
+- **Regex** — natural language parser
+- **Ollama** (optional) — local LLM as NLP fallback
 
-## Proximos passos
+## Next steps
 
-- [ ] Recomendacoes personalizadas de estudo com base no desempenho
-- [ ] Deteccao de alunos em risco com criterios configuráveis
-- [ ] Historico de notas e analise de evolucao
-- [ ] Interface web
+- [ ] Personalized study recommendations based on performance
+- [ ] At-risk student detection with configurable criteria
+- [ ] Grade history and progress analysis
+- [ ] Web interface
 
-## Contato
+## Contact
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wfsahb@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cauafdev)
